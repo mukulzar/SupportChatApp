@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet permission (you probably already have this) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Permission to read images from storage -->
+    <!-- For Android 12 and below -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!-- For Android 13+ (Tiramisu and above) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <!-- Optional: if you want to save images to gallery -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"
+        tools:ignore="ScopedStorage" />
+
+    <!-- Notification permission (you might already have this) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_app_logo1"
+        android:label="Teva"
+        android:roundIcon="@drawable/ic_app_logo1"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CustomerCare"
+        tools:targetApi="31">
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginScreen"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".UserConvoForAdmin"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".CredsInsertionUser"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".UserChatsForAdmin"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".UserInterface"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".SignUpScreen"
+            android:exported="true">
+        </activity>
+
+        <activity
+            android:name=".ProfileScreen"
+            android:exported="false">
+        </activity>
+
+    </application>
+
+</manifest>

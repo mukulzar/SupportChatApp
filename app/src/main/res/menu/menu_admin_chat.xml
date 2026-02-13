@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- menu_admin_chat.xml - Create this file in res/menu folder -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_close_ticket"
+        android:title="Close Ticket" />
+
+    <item
+        android:id="@+id/menu_mark_pending"
+        android:title="Mark as Pending" />
+
+</menu>
